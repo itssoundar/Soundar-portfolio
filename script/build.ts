@@ -32,7 +32,7 @@ const allowlist = [
   "zod-validation-error",
 ];
 
-const SITE = "https://heysoundar.vercel.app";
+const SITE = "https://soundar.design";
 
 // Per-route metadata. Social crawlers (LinkedIn, WhatsApp, Slack...) do not run
 // JavaScript, so each case study gets its own static HTML file with the right
