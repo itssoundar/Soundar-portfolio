@@ -95,7 +95,7 @@ export function Footer() {
             and fueled by matcha!
           </p>
           <p className="text-[16px] md:text-[18px]">
-            © 2026 DznwithSoundar
+            © 2026 Soundar
           </p>
         </motion.div>
 

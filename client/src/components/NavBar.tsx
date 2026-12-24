@@ -33,8 +33,8 @@ export function NavBar() {
   return (
     <div className="fixed top-6 left-1/2 -translate-x-1/2 w-full max-w-5xl px-4 z-[9998]">
       <nav className="bg-white/95 md:backdrop-blur-md flex items-center justify-between px-3 py-2.5 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100/50">
-        <a href="/" aria-label="Soundar - home" className="pl-5 min-h-[44px] inline-flex items-center text-[15px] font-medium tracking-[0.03em] text-[#111] hover:opacity-80 transition-opacity font-sans">
-          DZNWITHSOUNDAR
+        <a href="/" aria-label="Soundar - home" className="pl-4 min-h-[44px] inline-flex shrink-0 items-center hover:opacity-80 transition-opacity">
+          <img src="/soundar-logo-v2.svg" alt="" width={1252} height={431} className="block h-9 w-auto md:h-10" />
         </a>
         
         <div className="flex items-center gap-4 md:gap-6 pr-1">

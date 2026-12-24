@@ -105,7 +105,7 @@ export function TalkToAiModal({ isOpen, onClose }: TalkToAiModalProps) {
                     </div>
                     <div>
                       <p className="text-[12px] font-medium uppercase tracking-[0.28em] text-[#8a8276]" data-testid="text-ai-kicker">
-                        DZNWITHSOUNDAR
+                        Soundar
                       </p>
                       <h2 className="mt-2 font-serif text-[34px] leading-[0.98] tracking-[-0.05em] text-white sm:text-[42px] md:text-[56px]" data-testid="text-ai-name">
                         Talk to Soundar
